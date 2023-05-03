@@ -1,5 +1,8 @@
+
+The registration channel makes an account for the user. Features such as linking DCS GUID might be included here later.
 ![1registrationScreen](https://user-images.githubusercontent.com/39275678/235797251-4cbe593e-963c-4360-9d81-cb60cd1768e4.png)
 ![2registrationComplete](https://user-images.githubusercontent.com/39275678/235797560-42563222-2c79-4ddb-851c-86896e587b13.png)
+Once the user hits the registration button, he is granted access to the #league-registration channel. This page shows each of the leagues of available (that have been configured as it's own class in the code, implementing the InterfaceLeague-interface) 
 ![3leagueRegistrationChannel](https://user-images.githubusercontent.com/39275678/235797561-409bc98a-dfeb-4cab-9167-748d3518a8a1.png)
 ![4leagueRegistrationChannel_registrationComplete](https://user-images.githubusercontent.com/39275678/235797563-6624903f-a934-458f-9426-2831dc750937.png)
 ![5challengeChannelQueueEntrance](https://user-images.githubusercontent.com/39275678/235797564-b69fe02c-7319-49b2-9cbe-164d9ced3582.png)
